@@ -1,0 +1,1 @@
+local_dir = ".data/edu_fineweb10B"

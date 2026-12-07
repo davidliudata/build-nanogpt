@@ -1,0 +1,7 @@
+edu_fineweb10B/
+__pycache__/
+log/
+previous/
+hellaswag/
+model/
+checkpoints/
